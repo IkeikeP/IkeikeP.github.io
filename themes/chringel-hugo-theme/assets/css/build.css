@@ -37,6 +37,51 @@
   /*border: 4px double rgb(74 222 128) /* Add a green border */
 }
 
+.prose .about-photo {
+  margin: 0;
+  border: 3px solid #4ade80;
+  border-radius: 12px;
+}
+
+.prose .about-lead {
+  font-family: 'Comfortaa';
+  font-size: 1.4em;
+  line-height: 1.45;
+  margin-top: 0;
+}
+
+.prose h2.job-title {
+  font-size: 1.25em;
+  margin-top: 2em;
+  margin-bottom: 0.5em !important;
+}
+
+.about-intro {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .about-intro {
+    grid-template-columns: 5fr 6fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .image-row {
+    max-width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .image-row .scaled-image {
+    width: calc(50% - 6px);
+    max-width: calc(50% - 6px);
+    margin: 0;
+  }
+}
+
 
 @font-face {
   font-family: "Comfortaa";

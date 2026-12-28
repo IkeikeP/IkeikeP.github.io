@@ -3,7 +3,7 @@ languageCode = 'en-us'
 title = 'Francisco Bicho'
 theme = "chringel-hugo-theme"
 
-copyright = "© 2023 Copyright Francisco Bicho"
+copyright = "© 2026 Copyright Francisco Bicho"
 
 pluralizelisttitles = false
 paginate = 10
@@ -11,7 +11,9 @@ enableEmoji = true
 
 [Params]
     name = "Francisco Bicho"
-    description = "Game Developer"
+    description = "Technical Lead – Live Games, Backend and Engine Technology"
+    # Preview image for shared links
+    images = ["images/fran.jpg"]
 
     github_user = "IkeikeP"
     github_repo = "https://github.com/IkeikeP/IkeikeP.github.io"
@@ -24,7 +26,7 @@ enableEmoji = true
     # User image
     titleImage = 'images/fran5.png'
     # Copyright text displayed in footer
-    footerCopyrightText = '© 2023 Copyright Francisco Bicho'
+    footerCopyrightText = '© 2026 Copyright Francisco Bicho'
 
 # Favicons config
 # Get your favicons from https://realfavicongenerator.net/

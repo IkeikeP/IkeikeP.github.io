@@ -1,6 +1,8 @@
 ---
-author: Debugging Games & Dodging Bananas. Where code meets chaos - welcome!
+author: Francisco Bicho
 title: Hi, I'm Francisco.
 date: 2021-12-09
 ---
-Debugging Games & Dodging Bananas.
+**Technical Lead – Live Games, Backend and Engine Technology**
+
+Currently working on Dune: Awakening at Funcom.
